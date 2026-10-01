@@ -35,9 +35,8 @@ dist-pack/
 .reference/
 
 # Secrets. These stay on the machine that made them.
-.env
-.env.*
 .dev.vars
 *.local
 
 .DS_Store
+config.bat
